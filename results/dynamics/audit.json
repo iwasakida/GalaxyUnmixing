@@ -1,0 +1,21 @@
+{
+  "DYNAMICS_PROTOCOL.md": "81d440ffce5f59aa253d28bf0392c84b88d8c514dc66723f7153d8d4de638ebe",
+  "scripts/dyn_audit.py": "25d24c8cd3a085651475f1f26d2913298cab8d8e137845b006367f00640f9cd3",
+  "scripts/dyn_models.py": "ba0eeb2bfa78ee3e3331d466466c335cfbc67466b2bfd1fcc9ccf74b80f1294e",
+  "scripts/dyn_plot.py": "4a33c657a42283a5895e03f2389f501dcbdfefce2564128e200ddd3b63de5da4",
+  "scripts/dyn_radial.py": "6d73156715c7225f3450fda92f2a09c78968632043406f169d662a3130c4854f",
+  "scripts/dyn_summary.py": "4f0f39d689e553f953b9aa9fe238dc625c822fe88bc4ed12d71622605382540b",
+  "scripts/dyn_time.py": "4b3ce7d654532990a7076e7ff187b26225e37a99e4672657145f8d99c6291293",
+  "results/dynamics/epochs.csv": "d04a89860655954286eea23b8614231bcc32ff8025b34f7de2281fc1cbe26b14",
+  "results/dynamics/fits.csv": "b75d3528ddca6c1abea3eb4a25f560f0ce586ba9f3df507c23124ab81a781717",
+  "results/dynamics/folds.csv": "f2106021c4bee0d39102e09debd986c5cf9d025b9c74cf0499cd5cf0d1117a6d",
+  "results/dynamics/gains.csv": "751ec9dd16462be1d562fa8326bfac28a8c1c887d359203943ed6d7674b2ae04",
+  "results/dynamics/radial.csv": "5f37f6ea051aa9632879332614cbec5f7b67e72ccf1b3cee9c43203ec9f2ada4",
+  "results/dynamics/scales.csv": "f943500e002ddc6d146014c079afe543ba9f638b9d2f905352abaca643c0260a",
+  "results/dynamics/scores.csv": "b812a3f545fe524367c4afee4f2908af0e27d12532f0dba1964bfad0a0aa0e72",
+  "results/dynamics/selection.csv": "9d260e80659e0ab9fa960e7f65f897c8d853d3733088c9f91bd611544c710011",
+  "results/dynamics/zone_difference.csv": "6650a4515b34c377f8c05af53f5afd7abd0be809221adaa7d30a337fe86dc3ee",
+  "results/dynamics/zones.csv": "eeb3f6e71770030f673bcf289a2c901e3ca8e85039356f9dd6be021d391ae573",
+  "data/dynamics/annuli.h5": "9e17d7e477418952c414c11c5f34d45b12929754d6a55fe1cf70abed58421332",
+  "data/dynamics/predictions.npz": "4233ea04790bc227bad7f9df91efcdbc1d2eb63266ce9ab4b06f3a70d8349dd4"
+}

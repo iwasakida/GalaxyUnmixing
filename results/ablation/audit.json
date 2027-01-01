@@ -1,0 +1,9 @@
+{
+  "cnn_replays": 78,
+  "cnn_max_delta": 1.7881393432617188e-07,
+  "tab_models": 216,
+  "lr_max_delta": {
+    "base": 1.208124034146607e-08,
+    "density": 2.0450388121817653e-07
+  }
+}

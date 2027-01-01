@@ -1,0 +1,23 @@
+{
+  "MEMORY_PROTOCOL.md": "836ca0bb1b7667d39fa09c60243580eb03c7692da15312416c8ddfb8c1f77375",
+  "scripts/memory_audit.py": "a55b67ab429964d00067deccaf613e2fe734ca5dfc25ef35d476511949b7c9c7",
+  "scripts/memory_bits.py": "44e413b7845e464905b7249cbe0581ed0470e1a5d24f81e1b70060c2ad79e3eb",
+  "scripts/memory_count.py": "d58ca923338993ffd8f890adc24056a75ee015a5811032e442c6b14fcdfdbd65",
+  "scripts/memory_events.py": "5b443780c3977f06a6e53b0271022999cb6df8bfead9da2b3d3a0b2d1372f02c",
+  "scripts/memory_plot.py": "b1e45cb1f6a86bd564f8e54c413ea80244a2fca0e4597333c6aa66ec2081ff04",
+  "scripts/memory_split.py": "addd19f33db7e4d71a9443c18ac85637932affb184b85728213187d3cf4189a0",
+  "scripts/memory_stats.py": "be488189442866fd3a5c4823d17d0a50c1f3fdce3fa8b93adb180f2f75870d4e",
+  "results/memory/bins.csv": "797e31de82468dbbbd02479d141998d966093690d506775aeebdbe41a034e683",
+  "results/memory/bits.csv": "e97ea72495eada74d36b98e9494f812034fe3ea8e0cec60c6b5631754cd0f45d",
+  "results/memory/contrasts.csv": "694c892271788290fe0b7aaec571b08195a447b179ea6e3d606e4c82830068ff",
+  "results/memory/count_bins.csv": "2d67f4ab29432c056c4fdeb9d98f7990d4fcdaeb3a2763bee4807ca3363f414e",
+  "results/memory/count_loss.csv": "8fab84f02ba04144d3d520f4932b280222561b38e984457d87495782228d1e7c",
+  "results/memory/count_slopes.csv": "f27c3843cb8ada58bf8bb711e475906340e8dc82a3919974bb677a7f1e47502d",
+  "results/memory/events.csv": "87fd22add44cc7400325f52d1bec56087530cdb5b4288b8aa9c49453b0d46901",
+  "results/memory/slopes.csv": "6a1854bb6b973794b552ecc3976ba45603fc66a611048c58ad84e5144ae264ea",
+  "results/memory/split_bins.csv": "edcd37ba1801e1225aa0de0b8f1a2cbf7833ad159de18678ebf2ee2da90cfb6c",
+  "results/memory/split_bits.csv": "98cb6a8f5f4956703b1c51801e3ec0a1eba3b26e59bc7355823153c985e39f14",
+  "results/memory/split_slopes.csv": "d984ed065fec0949968c0343913e6307a12ff4054ffed5c1e79f2f1a7b5f23be",
+  "data/memory/count_cv.npz": "7e27a8bfa9123b70fa7bddbfddea7a8ee0bc061e0819701a33a82a9d1587e54b",
+  "data/memory/origin_bins.h5": "911b1a9ca5ff7c4ca145e786177e06ee73c35b40c8e001813651ccc6fbd1f13b"
+}

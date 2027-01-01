@@ -1,0 +1,27 @@
+\section*{The observed contrast survives a change of estimator}
+Does the association between stellar age and image class depend on the spectral estimator? We recovered spectra for all 377 selected galaxies. Both apertures passed the coverage cut for 274 of 279 post-mergers and 97 of 98 controls. We compared both estimators on these 371 galaxies (Fig.~3).
+
+\panel{refit}{\textbf{Observed post-mergers have lower intermediate-age fractions in both apertures.} (A) Circles show FIREFLY and squares show pPXF for the same 371 galaxies. Each point gives the post-merger mean minus the control mean. (B) The catalogue comparison uses all 371 galaxies. The surrogate assigns 253 post-mergers and 93 controls among them. Matching on mass and redshift yields 95 pairs using catalogue labels. Bars give 95\% bootstrap intervals for galaxies or pairs.}
+
+FIREFLY gave a contrast of $-8.83$ percentage points ($-10.91$ to $-6.74$). The spectral fitting procedure used for the simulations, pPXF, gave $-11.04$ points ($-14.11$ to $-8.27$). The mean pPXF fractions were 5.17\% in post-mergers and 16.21\% in controls. The paired change between estimators was $-2.21$ points ($-5.31$ to $+0.85$). A relaxed spatial coverage threshold of 80\% retained 374 galaxies and gave $-10.99$ points.
+
+The radial ordering was less stable. The inner minus outer contrast between classes was $-3.02$ points for FIREFLY and $+2.43$ for pPXF. Their paired difference was $+5.45$ points (3.16 to 7.88) in a class-stratified bootstrap. Both estimators place post-mergers below controls at both radii, but they disagree on where the deficit is larger.
+
+\subsection*{Transfer to observed galaxies}
+We assigned a score to each observed galaxy using a model trained on all 420 simulated hosts. Its AUC against the catalogue labels was 0.301 (0.237 to 0.366). Ranking directly by the mean pPXF fraction gave 0.191 (0.141 to 0.246). We preserved the direction of both scores. These rankings measure disagreement with an image label. The observed galaxies have no known tree-based target.
+
+We matched without replacement within 0.1 dex in stellar mass and 0.01 in redshift, maximizing the number of pairs and minimizing squared distances in units of these limits. The pPXF contrast remained $-9.54$ points ($-12.58$ to $-6.55$). The classifier AUC was 0.331 (0.254 to 0.410). Differences in these two covariates alone therefore appear insufficient to explain the observed ranking.
+\newpage
+\section*{The observed classes differ in current activity}
+The post-merger group has a mean S\'ersic index of 4.71, compared with 1.73 for controls. The controls also have stronger H$\alpha$ emission in both apertures. We examined how the contrast changes when we emphasize galaxies with similar measured properties across the two classes (Fig.~4). This is an exploratory comparison, motivated by the observed differences between groups.
+
+\panel{overlap}{\textbf{Balancing current activity reduces the observed contrast.} Circles show FIREFLY and squares show pPXF. The base set includes stellar mass, redshift, projected axis ratio and point spread width relative to effective radius. Shape adds the S\'ersic index. Activity adds inner and outer H$\alpha$ equivalent widths after a log transformation. Each addition starts from the base set. The last row includes all seven variables. Bars show 95\% intervals from 2,000 class-stratified resamples of 274 post-mergers and 97 controls with weights refitted.}
+
+We estimated the probability $e$ of membership in the image post-merger group by logistic regression on standardized covariates, using a ridge penalty of 0.05 on the slopes. We weighted post-mergers by $1-e$ and controls by $e$, normalizing each group separately. For the full covariate set the largest remaining mean imbalance was 0.013 standard deviations. The effective sample size, $(\sum w)^2/\sum w^2$, fell to 45.7 post-mergers and 28.8 controls.
+
+Balancing the base variables and emission reduced the pPXF contrast to $+0.17$ points ($-2.87$ to $+3.22$). Adding shape gave $-1.91$ points ($-6.95$ to $+3.15$), compared with $+3.35$ points for FIREFLY. Their paired difference of $-5.26$ points ($-10.20$ to $+0.35$) leaves the ordering uncertain. The weighted comparison describes a narrow region of overlap. A merger can itself affect morphology and emission, so this calculation cannot identify a causal effect of either property.
+
+\section*{Implications}
+A change of label attenuated the simulated contrast without reproducing the large negative contrast observed in MaNGA. The observed controls contained a much larger intermediate-age component than the simulated image controls. The difference persisted across spectral estimators and narrowed in galaxies with similar current activity. Selection of the comparison group therefore matters when testing a history predictor against morphological classifications.
+
+The two samples differ in selection, spatial coverage and spectral realism. Smooth screens and idealized neighbours do not capture the full structure of disturbed galaxies. The discrepancy could include differences in simulated star formation, dust, measurement and image selection. An independent sample with a merger diagnostic that does not reuse optical morphology would help discriminate these possibilities.

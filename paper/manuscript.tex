@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=21mm,bottom=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath,microtype,graphicx,booktabs,amsmath}
+\usepackage[hypcap=false,font=small,labelfont=bf]{caption}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{154C67}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{GALAXY EVOLUTION\quad /\quad RESEARCH DRAFT}}
+\fancyhead[R]{\small Merger histories and image selection}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{.26em}
+\newcommand{\fracstar}{f_{1\text{--}3}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\panel}[2]{\par\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{figures/#1.pdf}\par\vspace{-5pt}\captionof{figure}{#2}\end{minipage}\par\vspace{7pt}}
+\begin{document}
+\noindent{\LARGE\bfseries Image selection weakens the link between intermediate-age stars and recent major mergers in IllustrisTNG\par}
+\smallskip
+\noindent\textcolor{ink}{\small Working manuscript $\cdot$ 1 January 2027}
+\subsection*{Abstract}
+Can stellar ages recover a galaxy's merger history when images supply the labels? We compared merger trees and an image classifier on the same 565 projections of 277 simulated galaxies. The stellar mass fraction assigned to ages of 1--3 billion years was 5.79 percentage points higher in galaxies with a recent major merger than in controls. Image selection reduced this contrast to 1.18 points. The paired change was $-4.61$ points (95\% host bootstrap interval $-7.46$ to $-1.89$). Only 17.25\% of image-selected post-merger projections met the history criterion, compared with 4.24\% of image controls. \input{abstract_obs}
+These results limit what agreement with image classifications can establish about the recovery of individual merger histories.
+
+\section*{Which event does a spectrum identify?}
+A galaxy can acquire intermediate-age stars from a companion or form them in its own gas. Those stars can predate the encounter. Tidal features, meanwhile, depend on the viewing direction, the orbit and the time since the encounter \cite{lotz}. These different clocks complicate tests of a spectroscopic merger classifier. A model that ranks galaxies by their merger history may perform poorly when scored against visible disturbance.
+
+Merger trees record the connections between progenitors and descendants \cite{rodriguez}. Imaging catalogues instead assign probabilities to merger stages from galaxy morphology \cite{nevin,comerford}. Integral-field measurements have revealed radial variations in current star formation among observed post-mergers \cite{thorp}. Here we ask how the stellar populations accumulated over a longer interval separate two classes, and how much of that separation survives when we change only the class assignment.
+
+We first hold the synthetic spectra and the set of viewing directions fixed. This comparison isolates the effect of applying two label definitions to identical measurements. We then hold observed galaxies fixed and change the stellar population estimator. These two experiments address different sources of disagreement. Neither assigns a merger time to an individual observed galaxy.
+
+\section*{A controlled comparison in a simulation}
+We used 420 central galaxies in distinct groups at redshift zero in TNG100-1 \cite{tng,nelson}. A recent major merger required a stellar mass ratio of at least one quarter and coalescence within the past 2 Gyr. Of the 420 galaxies, 71 met this criterion. We generated three perpendicular views per galaxy. An approximation to the published imaging probabilities selected major post-mergers and controls, leaving ambiguous and other stages outside the comparison. We defined $\fracstar$ as the arithmetic mean of the fitted stellar mass fractions in the age interval 1--3 Gyr in two projected apertures, 0--2 and 2--4 kpc. We fitted the spectra with penalized pixel fitting (pPXF). This quantity describes the inner galaxy and gives both apertures equal weight.
+\newpage
+\section*{Image selection mixes different merger histories}
+Of 1,260 projections, 977 passed the image quality criteria. The stage classifier assigned 400 to the major post-merger class and 165 to the control class. These 565 projections came from 277 galaxies. Three galaxies contributed views to both classes. A positive contrast throughout denotes a higher mean in the merger class. All intervals in the main analysis are 95\% bootstrap intervals with each galaxy resampled as a unit.
+
+\panel{mixture}{\textbf{The two image classes contain overlapping populations.} (A) The fraction of projections with a major merger in the past 2 Gyr is 69/400 in image post-mergers and 7/165 in image controls. (B) Differences in $\fracstar$ on the same rows. The history comparison uses 76 positive and 489 negative projections. The third row predicts the image contrast from the history fractions in A and the history contrast in B. The last row subtracts this prediction from the measured image contrast. Points show estimates and bars show 95\% intervals from 4,000 host resamples.}
+
+Classifying the same spectra by history gave mean fractions of 7.55\% and 1.75\% in the merger and control groups. Their difference was 5.79 percentage points (2.86 to 8.93). The image groups had means of 2.88\% and 1.70\%, a difference of 1.18 points ($-0.23$ to 2.53). The change came mainly from a lower mean in the positive class. Giving each galaxy equal total weight across its selected views yielded contrasts of 5.88 and 0.94 points, respectively.
+
+How much attenuation follows from mixing the two history classes? Let $H$ denote a qualifying tree event, $I$ an image post-merger and $\Delta_H$ the mean difference in $\fracstar$ by history. If the mean fraction at fixed $H$ is independent of $I$, the predicted image contrast is
+\[
+ \Delta_{\rm mix}=\left[P(H=1\mid I=1)-P(H=1\mid I=0)\right]\Delta_H .
+\]
+The two history fractions differed by 13.01 points (5.84 to 20.00). Multiplying their difference by the history contrast predicted 0.75 points (0.24 to 1.42). The measured contrast exceeded this value by 0.43 points ($-0.95$ to 1.70). This residual permits additional selection within history classes. Only seven image controls had a qualifying merger, limiting our ability to measure that dependence.
+
+The imaging probabilities refer to a shorter post-coalescence stage. Restricting the tree window to 1 Gyr left 24 qualifying projections among the image post-mergers and two among the controls. The tree contrast increased to 9.54 points (4.05 to 14.69). Matching the nominal time window therefore preserved the discrepancy, although the short-window sample contains few independent events. The history fractions in Fig.~1 depend on the selection of simulated galaxies and cannot calibrate the purity of a survey catalogue.
+\newpage
+\section*{The radial signal depends on the evaluation target}
+As a second test (Fig.~2), we ranked projections by $\fracstar$ and by a gradient-boosted classifier trained on the mean and the inner minus outer fraction. Both scores increase in the direction learned or specified for a recent merger. We report the area under the receiver operating characteristic curve (AUC), the probability that a randomly chosen positive outranks a negative, with half credit for ties. Each simulated galaxy received predictions from a model trained without its group.
+
+\panel{ranking}{\textbf{Changing the target changes the apparent value of spatial information.} (A) Circles show the mean mass fraction and squares the classifier. The two tree windows contain 76 and 26 positive projections. The image class contains 400 positives. Bars indicate 95\% host bootstrap intervals on the same 565 projections. The classifier always trained on the 2 Gyr target. (B) Each point shows the AUC of the two-feature model minus that of a separately trained mean-only model for one of 20 five-fold partitions grouped by observing template. Vertical offsets separate sorted values. Dashed lines mark chance in A and equal performance in B.}
+
+Across all 420 hosts the mean alone achieved an AUC of 0.704, close to the classifier's 0.708. Within the image-selected sample the classifier reached 0.748 (0.660 to 0.829) against the tree and 0.606 (0.527 to 0.681) against the image class. The paired change was $-0.142$ ($-0.243$ to $-0.038$). The mean fraction alone gave 0.727 and 0.604. A single eligible view per host gave classifier AUCs of 0.729 and 0.594.
+
+To isolate the contribution of spatial information within the same model family, we trained a second boosted classifier on the mean alone. Across 20 partitions that kept observations sharing an instrumental template together, adding the radial difference increased AUC by 0.038 on average for the tree target (range 0.016 to 0.064). The change averaged 0.013 for image labels (range $-0.008$ to 0.038). The mean-only model can learn a non-monotone ranking, so this comparison differs from ranking directly by the measured fraction.
+
+\subsection*{Sensitivity to shared observing conditions}
+The selected galaxies shared 143 observing templates. A second bootstrap that also varied template frequencies widened the interval for the AUC change to $-0.312$ to $+0.037$. Under this resampling the change in the mass-fraction contrast remained negative ($-9.67$ to $-0.14$ points). The evidence for a change in the mean contrast is more stable than that for a change in classifier performance. Both intervals condition on the fitted spectral models and the image classifier.
+\newpage
+\input{observations}
+\newpage
+\input{methods}
+\newpage
+\input{references}
+\end{document}

@@ -1,0 +1,9 @@
+scope,case,good,changed,direct,excluded
+all,base,1197,0,0,573
+all,near,1193,20,0,575
+all,dust,980,319,6,410
+all,both,977,337,6,412
+common,base,969,0,0,441
+common,near,969,11,0,448
+common,dust,969,90,6,405
+common,both,969,103,6,408

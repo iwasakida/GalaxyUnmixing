@@ -1,0 +1,29 @@
+{
+  "frames": 1643,
+  "data_files": 1616,
+  "events": {
+    "ok": 162,
+    "too_few": 3
+  },
+  "valid_epochs": 1612,
+  "hosts": 141,
+  "hashes": {
+    "TRACK_PROTOCOL.md": "3d13fb79ce48d93d1f3bb32aef1d2685ff62ad1ca59a9e5eaebf3b03563b0dab",
+    "track_audit.py": "cd6a92054057850e289787dcbf5c0c76529831864d93b367c20461e77bffd4f7",
+    "track_fetch.py": "47bd65390004202e12277b6d7b6c3dfd5a0418c9c857722ec717698cf64968f2",
+    "track_fit.py": "1d5c544378451f6cc749af9efb57471abdc8e6631a1c11a284a18beeee21c099",
+    "track_measure.py": "b3ac62ffafd859c2138c9cc150602d16fff4b243e7b99ca4bb330e67eb16079c",
+    "track_plot.py": "8fff70ebfc925e19fd378d8f0836c3500188e453ad9cb7d261ee957be51477be",
+    "track_retention.py": "55950029dda8e4f4bc87ba4f908e957d8a025d55b5c7a18e757e081659a9d41e",
+    "contrasts.csv": "19d0358809d364ae58614f76a006a0526c791aae061112dafa366300da58469e",
+    "coverage.csv": "5db7b29845390ff467f8dea4f557debc2715fb1803a2cfd6866191907b617510",
+    "crossings.csv": "342e09f8f41f2b7f41aa1f484e282ffa00b40e954a56906b1a0ef27f2bc55a7d",
+    "epochs.csv": "ed970fb060ee6f89c587c794243e61dd92153889ea5c593eed13edff2b273bf8",
+    "means.csv": "9082552e1ce725a3da0cc93f287e0cf2b028d92bee4048a7e2a0ede830110a65",
+    "ratio_difference.csv": "88c7936235dff2e5f13649c259d243bb79502e32cdb3765afe65bafd7480e007",
+    "retention.csv": "60a347d1617317bcc5d82a6c4d6bba9ebb832fc8b1acf743c4a5d60ac7fc8555",
+    "selection.csv": "732540a12840df07205a0fa4cb3f0fd5cacf24e10b02302ba6d3e7fc02e054ac",
+    "series.csv": "a93e6a690bf82215c0b54401840d598b89a08070475129d0553468eca47a078b",
+    "timescales.csv": "298b9c1706f34426e0370d8a17636a66dc7f22edf49855befd7da1cb0f6fac81"
+  }
+}

@@ -1,0 +1,7 @@
+clock,criterion,exp,floor,double,power
+elapsed,aicc,0,9,0,6
+elapsed,bic,0,5,8,2
+dyn,aicc,0,11,0,4
+dyn,bic,0,7,7,1
+integral,aicc,0,11,0,4
+integral,bic,0,7,7,1
